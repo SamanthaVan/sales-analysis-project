@@ -680,9 +680,9 @@ new Chart(document.getElementById('chart-products'), {
       }
     },
     scales: {
-      x: { grid: gridOpts, ticks: { ...tickOpts, callback: v => '$'+(v/1000).toFixed(0)+'k' } },
-      y: { grid: { display: false }, ticks: { color: '#9ca3af', font: { size: 10 } } }
-    }
+  x: { grid: gridOpts, ticks: { ...tickOpts, callback: v => '$'+(v/1000).toFixed(0)+'k' } },
+  y: { grid: { display: false }, ticks: { color: '#9ca3af', font: { size: 10 } }, afterFit: (axis) => { axis.width = 160; } }
+}
   }
 });
 
